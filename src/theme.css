@@ -1,0 +1,8 @@
+@theme {
+  /* Your custom purple palette */
+  --color-midnight: #0f051d;
+  --color-vivid-purple: #9b6dff;
+  
+  /* You can add custom fonts or animations here too */
+  --font-brand: "Inter", sans-serif;
+}
