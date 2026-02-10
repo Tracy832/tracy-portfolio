@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 
 const certifications = [
   { title: "Hedera Hashgraph Association", year: "2025", org: "Hedera Network", description: "Specialized in Decentralized Ledgers, Smart Contracts, and Consensus Services.", color: "group-hover:shadow-green-500/30", border: "group-hover:border-green-500/50" },
